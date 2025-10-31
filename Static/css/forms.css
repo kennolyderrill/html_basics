@@ -1,0 +1,33 @@
+.form-box{
+    width: 100%;
+    max-width: 320px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    font-family: sans-serif;
+}
+form{
+    width: 100%;
+}
+input,button{
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+button{
+    background-color: rgb(36, 135, 193);
+    color: white;
+    border: none;
+    padding: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(28, 24, 87);
+}
+label{
+    color: rgb(22, 130, 166);
+}

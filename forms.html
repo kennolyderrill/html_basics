@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="Static/css/forms.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+    <div class="form-box">
+        <form>
+            <h2>Create an account</h2>
+            <label for="fname">First Name:</label>
+            <input type="text" name="fname" id="fname" required placeholder="First Name">
+            <label for="lname">Last Name:</label>
+            <input type="text" name="lname" id="lname" required placeholder="Last Name">
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" required placeholder="Email">
+            <label for="pass">Password:</label>
+            <input type="password" name="pass" id="pass" required placeholder="password">
+            <label for="cpass">Confirm Password:</label>
+            <input type="password" name="cpass" id="cpass" required placeholder="confirm password">
+            <label for="Male">Male</label>
+            <input type="radio" id="Male" name="Gender" required>
+            <label for="Female">Female</label>
+            <input type="radio" id="Female" name="Gender" required>
+            <label for="other">other</label>
+            <input type="radio" id="other" name="Gender" required>
+            <label for="Course">Course Selected</label>
+            <select name="course" id="course">
+                <option value="js">Javascript</option>
+                <option value="react">Reactjs</option>
+                <option value="Cybe">Cybersecurity</option>
+                <option value="Data">Datascience</option>
+                <option value="lar">Laravel</option>
+
+            </select><br><br>
+            <label for="upload">Upload Profile pic</label>
+            <input type="file" id="upload" required>
+                 
+
+
+            <button type="submit">Register</button>
+             
+
+        </form>
+    </div> 
+</body>
+</html>
